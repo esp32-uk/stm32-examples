@@ -1,8 +1,10 @@
-# STM32 examples and peripheral programming
+# STM32 programming and peripheral examples
 
-Engineering reference collection from [esp32.co.uk](https://esp32.co.uk/?utm_source=github&utm_medium=referral&utm_campaign=technical_library). This index contains 59 published guides selected by WordPress category and/or title as of 29 November 2026. Full diagrams, context, hardware requirements and instructions remain in the linked articles.
+A collection of STM32 tutorials, mainly using the Blue Pill and STM32 HAL. Topics range from basic GPIO and timers to DMA, communications, bootloaders and debugging. CubeMX settings and the surrounding code matter just as much as the peripheral calls themselves.
 
-## Browse the guides
+Full tutorials, wiring diagrams and explanations are on [esp32.co.uk](https://esp32.co.uk/?utm_source=github&utm_medium=referral&utm_campaign=technical_library).
+
+## STM32 tutorials
 
 - [Arduino UNO Q App Lab Guide: Linux, STM32 MCU and Arduino Bridge/RPC](https://esp32.co.uk/arduino-uno-q-app-lab-bridge-rpc-guide/?utm_source=github&utm_medium=referral&utm_campaign=technical_library)
 - [Best STM32 Development Boards in 2026: Blue Pill, Black Pill, Nucleo and More](https://esp32.co.uk/best-stm32-development-boards-2026-blue-pill-black-pill-nucleo/?utm_source=github&utm_medium=referral&utm_campaign=technical_library)
@@ -64,11 +66,7 @@ Engineering reference collection from [esp32.co.uk](https://esp32.co.uk/?utm_sou
 - [STM32F407VET6 Development Board Pinout and Hardware Guide (2026)](https://esp32.co.uk/stm32f407vet6-development-board-pinout-hardware-guide-2026/?utm_source=github&utm_medium=referral&utm_campaign=technical_library)
 - [STM32F411 Black Pill Pinout, GPIOs, USB & Arduino Guide (2026)](https://esp32.co.uk/stm32f411-black-pill-pinout-gpio-usb-arduino-guide/?utm_source=github&utm_medium=referral&utm_campaign=technical_library)
 
-## Using the resources
-
-Check the exact board, component version, voltage levels and software versions in each guide. Examples and extracted snippets are not necessarily standalone programs or independently validated. For mains equipment, batteries and moving machinery, use appropriate independent safety protection and qualified installation.
-
-## Related repositories
+## Other projects
 
 - [ESP32 boards, pinouts and hardware reference](https://github.com/esp32-uk/esp32-pinouts)
 - [Home Assistant projects and integrations](https://github.com/esp32-uk/home-assistant-projects)
@@ -79,4 +77,4 @@ Check the exact board, component version, voltage levels and software versions i
 - [ESPHome configurations](https://github.com/esp32-uk/esphome-projects)
 - [Complete website catalogue](https://github.com/esp32-uk/esphome-projects/blob/main/docs/website-catalog.md)
 
-Corrections are welcome through GitHub issues. Include relevant hardware and version information. Never submit credentials.
+Found an error or have something useful to add? Open an issue.
