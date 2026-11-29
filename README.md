@@ -4,6 +4,10 @@ A collection of STM32 tutorials, mainly using the Blue Pill and STM32 HAL. Topic
 
 Full tutorials, wiring diagrams and explanations are on [esp32.co.uk](https://esp32.co.uk/?utm_source=github&utm_medium=referral&utm_campaign=technical_library).
 
+## Downloadable C routines
+
+[Bench-test routines](examples/) for PWM output, cycle counting, encoder counters and SPI flash identification.
+
 ## STM32 tutorials
 
 - [Arduino UNO Q App Lab Guide: Linux, STM32 MCU and Arduino Bridge/RPC](https://esp32.co.uk/arduino-uno-q-app-lab-bridge-rpc-guide/?utm_source=github&utm_medium=referral&utm_campaign=technical_library)
